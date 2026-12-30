@@ -17,9 +17,6 @@ Ein motorisierter Aufzug für die Kugelbahn: Eine 3D-gedruckte Förderschnecke h
 | Antrieb | NEMA 17 (42,2 × 42,2 × 47,3 mm, Welle 5 mm), A4988, ca. 0,4 A |
 | Versorgung | 12 V, ≥ 1 A |
 
-> [!NOTE]
-> **Stand: konstruiert und am Rechner geprüft, aber noch nicht gedruckt oder aufgebaut.** Kugeldurchmesser und Klemmung vor dem Drucken der großen Teile prüfen: Kugel messen und zuerst die Testplättchen drucken. Auch der Übergang vom Auslauf auf die Bahn ist noch nicht an echten Teilen getestet.
-
 > [!WARNING]
 > Kleine Teile und Kugeln können verschluckt werden, nicht für Kinder unter 3 Jahren. Nur unter Aufsicht eines Erwachsenen betreiben. Zum Öffnen und bei Arbeiten an der Schnecke den Netzstecker ziehen.
 
@@ -124,7 +121,7 @@ Tempo mit RV1: 18–55 U/min, das sind höchstens ebenso viele Kugeln pro Minute
 
 ## Prüfungen
 
-Am Rechner geprüft, noch nicht an gedruckten Teilen:
+Am Rechner geprüft:
 
 - **Kugelweg:** Kanal, Wendel mit Stoßstellen, Einzug und Auswurf ohne Klemmen (24,5-mm-Kugel)
 - **Einbau:** keine Überschneidungen zwischen Motor, Platine und Druckteilen
