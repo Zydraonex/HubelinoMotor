@@ -1,0 +1,7 @@
+# Generator- und Pruefskripte (nicht veroeffentlicht)
+*.py
+*.sh
+tools/
+__pycache__/
+*.log
+*.bak
